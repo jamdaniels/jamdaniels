@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi, I'm Cem
+
+Design engineer in Switzerland, building web and desktop apps from the first sketch to a signed release. Mostly working with **TypeScript, React, Rust, and Tauri**.
+
+- **Craft over clutter** — caring as much about how software looks and feels as how it works
+- **Local-first AI** — testing and shipping on-device models so you don't have to trade privacy for capability
+- **Pragmatic engineering** — 15 years in tech support and systems engineering taught me to fix what's actually broken
+
+[jamdaniels.com](https://jamdaniels.com) · [X](https://x.com/coding_jam) · [Email](mailto:hi@jamdaniels.com)
+
 
 <!--
 **jamdaniels/jamdaniels** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
